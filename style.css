@@ -1,0 +1,201 @@
+body{
+  margin:0;
+  height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  overflow:hidden;
+
+  font-family:Arial;
+
+  background:
+  linear-gradient(
+  180deg,
+  #021526,
+  #062B4A,
+  #0A3A5A
+  );
+
+  transition:2s;
+
+  color:#d7e1ea;
+}
+
+/* CONTENEDOR */
+.contenedor{
+
+  width:85%;
+  max-width:550px;
+
+  text-align:center;
+
+  background:
+  rgba(12,20,32,0.55);
+
+  backdrop-filter:blur(14px);
+
+  padding:30px;
+
+  border-radius:25px;
+
+  border:
+  1px solid rgba(255,255,255,0.08);
+
+  box-shadow:
+  0 10px 40px rgba(0,0,0,0.45),
+  0 0 80px rgba(0,0,0,0.3);
+
+  z-index:2;
+
+  animation:entrada 1s ease;
+
+}
+
+/* ENTRADA */
+@keyframes entrada{
+
+  from{
+    opacity:0;
+    transform:translateY(30px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+
+}
+
+/* TÍTULO */
+h1{
+  font-size:35px;
+  color:#d7e1ea;
+}
+
+/* TEXTO */
+p{
+
+  line-height:1.9;
+
+  transition:0.5s;
+
+  white-space:pre-line;
+
+  font-size:17px;
+
+  opacity:0.95;
+
+  color:#d7e1ea;
+
+  animation:aparecer 1s ease;
+
+}
+
+/* FOTO */
+#foto{
+
+  width:170px;
+  height:170px;
+
+  object-fit:cover;
+
+  display:block;
+
+  margin:25px auto;
+
+  border-radius:25px;
+
+  box-shadow:
+  0 10px 30px rgba(0,0,0,0.4);
+
+  transition:1s;
+
+  animation:flotar 4s ease-in-out infinite;
+
+}
+
+/* BOTONES */
+button{
+
+  margin-top:20px;
+
+  padding:14px 30px;
+
+  border:none;
+
+  border-radius:50px;
+
+  background:
+  linear-gradient(
+  135deg,
+  #18344d,
+  #0c2236
+  );
+
+  color:#d7e1ea;
+
+  font-size:16px;
+
+  cursor:pointer;
+
+  transition:0.4s;
+
+  box-shadow:
+  0 8px 20px rgba(0,0,0,0.25);
+
+}
+
+/* HOVER */
+button:hover{
+
+  transform:
+  scale(1.08)
+  translateY(-2px);
+
+  box-shadow:
+  0 12px 25px rgba(0,0,0,0.35);
+
+}
+
+/* CORAZONES */
+.corazon{
+
+  position:fixed;
+
+  animation:subir 5s linear forwards;
+
+  color:#9bb6c9;
+
+  opacity:0.8;
+
+  pointer-events:none;
+
+}
+
+@keyframes subir{
+
+  from{
+    transform:
+    translateY(0)
+    scale(1);
+
+    opacity:0.8;
+  }
+
+  to{
+    transform:
+    translateY(-110vh)
+    scale(1.8);
+
+    opacity:0;
+  }
+
+}
+
+/* FOTO FLOTANDO */
+@keyframes flotar{
+
+  0%{
+    transform:
